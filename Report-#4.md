@@ -1,0 +1,2 @@
+Dodata animacija aktiviranja bombe, koalizija te animacije sa igracima koja prouzrokuje kraj igre, i manje izmene.
+U sledecem i verovatno poslednjem reportu: osvetljenje/teksture, bolja obrada kraja igre(da ne izgleda kao da je nastao bag) i popravka kretanja da bude vise glatko.
