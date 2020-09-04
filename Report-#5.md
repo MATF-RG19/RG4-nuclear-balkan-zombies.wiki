@@ -3,4 +3,5 @@ Ovim se projekat završava. Funkcija u main.cpp `unsigned int tekstura(const cha
 Par priznanja:
 >* dizajn je loš, neke klase imaju odgovornosti/metode za neke stvari koje bi trebale da se nalaze u drugim klasama
 >* neki delovi bi mogli da se podele u jos fajlova
+>* postoje tragovi neiskorišćenih delova koda, neka ostanu tu za svaki slučaj..
 >* ...
